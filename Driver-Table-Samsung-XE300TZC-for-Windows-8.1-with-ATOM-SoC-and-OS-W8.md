@@ -1,5 +1,7 @@
 ## **Driver for tables samsung with intel atom SOC and Windows 8.1 or other**
 
+Download Drivers for windows 8.1: https://github.com/MauCastillo/Driver-Tables-samsung-with-Windows-8
+
 How to find drivers for the Samsung XE300TZC-K01US and other models
 
 * PROBLEM:
