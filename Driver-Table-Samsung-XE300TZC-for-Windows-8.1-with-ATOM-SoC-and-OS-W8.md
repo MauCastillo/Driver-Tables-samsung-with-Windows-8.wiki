@@ -3,15 +3,16 @@
 Download Drivers for windows 8.1: https://github.com/MauCastillo/Driver-Tables-samsung-with-Windows-8
 
 How to find drivers for the Samsung XE300TZC-K01US and other models
+ 
 
-* PROBLEM:
+### PROBLEM:
 When reinstalling Windows the device does not recognize the volume+/- buttons
 - Touch panel
 - Sound
 - Wifi
 - Bluetooth
 
-* Fix: 
+### Fix: 
 Install the drivers, so that the operating system can use the hardware
 
 Requirements: 
